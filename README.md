@@ -82,6 +82,10 @@ MIT — do what you want with it.
 - GitHub: [AnkitRaj05](https://github.com/AnkitRaj05)
 - LinkedIn: [ankitraj-cse](https://www.linkedin.com/in/ankitraj-cse)
 
+  **Aditya Singh**
+- GitHub: [Singhadi27](https://github.com/Singhadi27)
+- LinkedIn: [adityasinghio](https://www.linkedin.com/in/adityasinghio/)
+
 ---
 
 If this project's useful to you, a star on GitHub goes a long way ⭐
